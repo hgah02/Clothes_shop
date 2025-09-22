@@ -23,17 +23,16 @@ public class Customer {
 
     @OneToOne
     @JoinColumn(name = "user_id", unique = true)
-    private User user;
+    private User user_id;
 
     public Customer() {}
 
-    public Customer(int id, String name, String email, String phone, String address, User user) {
-        this.id = id;
+    public Customer(int id, String name, String email, String phone, String address, User user_id) {
         this.name = name;
         this.email = email;
         this.phone = phone;
         this.address = address;
-        this.user = user;
+        this.user_id = user_id;
     }
 
     public int getId() {
@@ -76,11 +75,11 @@ public class Customer {
         this.address = address;
     }
 
-    public User getUser() {
-        return user;
+    public User getUser_id() {
+        return user_id;
     }
 
-    public void setUser(User user) {
-        this.user = user;
+    public void setUser_id(User user_id) {
+        this.user_id = user_id;
     }
 }
