@@ -1,8 +1,11 @@
 package com.example.clothes_shop.clothes_shop.Dto.request;
 
+import com.example.clothes_shop.clothes_shop.Entity.User.Role;
+
 public class UserRequest {
     private String username;
     private String password;
+    private Role role;
 
     public String getUsername() {
         return username;
@@ -18,5 +21,13 @@ public class UserRequest {
 
     public void setPassword(String password) {
         this.password = password;
+    }
+
+    public Role getRole() {
+        return role;
+    }
+
+    public void setRole(Role role) {
+        this.role = role;
     }
 }

@@ -13,9 +13,13 @@ spring:
       hibernate:
         dialect: org.hibernate.dialect.MySQL8Dialect
 
-  jwt:
-    secret: "MySuperSecretKeyThatIsAtLeast32Chars!"
-    expiration: 3600000
+jwt:
+  secret: "MySuperSecretKeyThatIsAtLeast32Chars!"
+  expiration: 3600000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
 
 server:
-  port: 8080
+  port: 8082

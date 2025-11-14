@@ -17,7 +17,8 @@ public class SecurityConfig {
         http
                 .csrf(csrf -> csrf.disable()) // Tắt CSRF cho REST API
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/api/users/**").permitAll() // Cho phép gọi mà không cần login
+                        .requestMatchers("/api/users/login", "/api/users/add").permitAll() // Cho phép gọi mà không cần login
+                        .requestMatchers("/api/admin/**").hasRole("ADMIN")
                         .anyRequest().authenticated() // Các API khác mới cần login
                 );
         return http.build();

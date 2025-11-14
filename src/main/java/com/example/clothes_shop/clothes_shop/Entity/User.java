@@ -17,10 +17,10 @@ public class User {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private Role role = Role.CUSTOMER;
+    private Role role = Role.ROLE_CUSTOMER;
 
     public enum Role {
-        ADMIN, CUSTOMER
+        ROLE_ADMIN, ROLE_CUSTOMER
     }
 
     public User() {}

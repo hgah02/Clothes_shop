@@ -4,7 +4,7 @@ public class ProductRequest {
     private String name;
     private float price;
     private int stock;
-    private int category_id;
+    private String category_name;
     private String image_url;
 
     public String getName() {
@@ -31,12 +31,12 @@ public class ProductRequest {
         this.stock = stock;
     }
 
-    public int getCategory_id() {
-        return category_id;
+    public String getCategory_name() {
+        return category_name;
     }
 
-    public void setCategory_id(int category_id) {
-        this.category_id = category_id;
+    public void setCategory_name(String category_name) {
+        this.category_name = category_name;
     }
 
     public String getImage_url() {

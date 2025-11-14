@@ -24,6 +24,9 @@ public class UserService {
         user.setUsername(request.getUsername());
         //Ma hoa mat khau
         user.setPassword(passwordEncoder.encode(request.getPassword()));
+        if(request.getRole().equals("ROLE_ADMIN")){
+            user.setRole(request.getRole());
+        }
 
         //Truy van luu doi tuong
         return userRepository.save(user);

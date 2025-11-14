@@ -36,7 +36,7 @@ public class ProductService {
         }
 
         //Lay category tu db
-        Category category = categoryRepository.findById(productRequest.getCategory_id())
+        Category category = categoryRepository.findByName(productRequest.getCategory_name())
                 .orElseThrow(() -> new RuntimeException("Khong tim thay category"));
 
         //Tao Product

@@ -12,11 +12,8 @@ import java.util.Date;
 
 @Component
 public class JwtUtil {
-    @Value("${jwt.secret}")
-    private String SECRET_KEY;
 
-    @Value("${jwt.expiration}")
-    private long jwtExpiration;
+    private String SECRET_KEY = "MySuperSecretKeyThatIsAtLeast32Chars!";
 
     public String generateToken(String data) {
         return Jwts.builder()
